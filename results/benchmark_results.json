@@ -1,0 +1,44 @@
+[
+    {
+        "model": "mobilenet_v2",
+        "params_M": 2.232,
+        "flops_G": 0.326,
+        "latency_ms": 18.74,
+        "best_val_acc": 87.69,
+        "best_val_loss": 0.3370,
+        "total_train_time_s": 1056.0
+    },
+
+    {
+        "model": "shufflenet_v2_x1_0",
+        "params_M": 1.26,
+        "flops_G":  0.152,
+        "latency_ms": 27.715,
+        "best_val_acc": 86.36,
+        "best_val_loss": 0.3690,
+        "total_train_time_s": 1144.6
+    },
+
+    {
+        "model": "efficientnet_b0",
+        "params_M":  4.015,
+        "flops_G":  0.414,
+        "latency_ms": 40.002,
+        "best_val_acc": 87.31,
+        "best_val_loss":  0.3494,
+        "total_train_time_s": 1157.4
+    },
+
+    {
+        "model": "custom",
+        "params_M": 2.232,
+        "flops_G": 0.326,
+        "latency_ms": 42.397,
+        "best_val_acc": 89.0152,
+        "best_val_loss": 0.303126,
+        "total_train_time_s": 1229.3
+    }
+
+]
+
+
